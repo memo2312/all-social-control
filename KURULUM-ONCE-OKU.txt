@@ -1,0 +1,78 @@
+﻿ALL SOCIAL CONTROL DESKTOP | v2.2
+Windows 10 / 11 - 64 bit | Arkadaşlar için deneme sürümü
+=====================================================
+
+1. KURULUM
+----------
+• ZIP dosyasına sağ tıklayın ve "Tümünü ayıkla" seçeneğini kullanın.
+• AllSocialControl-Bootstrap-v2.2.exe dosyasına çift tıklayın.
+• İlk kurulum onayı çıkarsa okuyup kabul edin.
+• Açılan terminal kurulum ilerlemesini gösterir. Komut yazmanız gerekmez.
+• Kurulum bitince yönetim paneli ayrı bir uygulama penceresinde açılır.
+
+İlk kurulumda internet bağlantısı gerekir. Bootstrap, bilgisayarınızdaki
+uyumlu PHP, Composer ve Node.js kurulumlarını arar. Eksik veya uyumsuz
+bileşenleri uygulama için indirir ve Laravel/React kütüphanelerini kurar.
+PHP 8.2 yeterli değildir; 8.3-8.5 gerekir. Mevcut PHP silinmez.
+İndirme hızına göre kurulum süresi değişir. İlerleyen indirmeleri kesmeyin.
+Kurulum tamamlandıktan sonra aynı EXE ile uygulamayı tekrar açabilirsiniz.
+
+Gereksinimler: Windows x64, ilk kurulum için internet ve şu tarayıcılardan
+biri: Brave, Microsoft Edge, Google Chrome veya Chromium. Brave önceliklidir.
+PHP başlatılamıyorsa resmi Microsoft Visual C++ x64 Redistributable gerekebilir.
+
+2. İLK KULLANIM
+---------------
+• İlk açılışta kendi yerel yönetici profilinizi oluşturun.
+• Bugün ekranından günlük görevleri ve içerik durumunu inceleyin.
+• Şablonlar sayfasından bir şablon oluşturun; Kullan ile yeni içerik hazırlayın.
+• Hesaplar / API ayarları üzerinden desteklenen hesapları yetkilendirin.
+  Kendi resmi geliştirici uygulama bilgilerinizi ve izinlerinizi kullanın.
+  Sosyal medya şifrelerinizi uygulamaya girmeyin. API anahtarlarını paylaşmayın.
+• Önce deneme içerikleriyle temel ekranları ve veri kaydını kontrol edin.
+• İşiniz bitince uygulamanın Kapat düğmesini kullanın.
+
+Her kullanıcı kendi Windows hesabında ayrı yerel verilere sahiptir.
+Bu ZIP kişisel profil, sosyal medya hesabı, token veya veritabanı içermez.
+Veriler ve kurulum dosyaları: %LOCALAPPDATA%\AllSocialControl
+Bu klasörü silmeyin. Bilgisayar kapalıyken yerel yayın görevleri çalışmaz.
+
+3. SORUN GİDERME
+----------------
+İlk kurulumda hata alırsanız mevcut kurulumu silmeyin. Önce hatayı okuyun.
+
+• Composer HTTP hatası (100): Uygulamanın indirdiği PHP 8.4 ve Composer
+  dosyaları kullanılıyorsa ve v2.2 kurulumu ikinci aşamada hata verdiyse,
+  başarısız Bootstrap penceresini kapatın. SORUN-GIDERME klasöründeki
+  AllSocialControl-Repair.exe dosyasını çalıştırın. BAŞARILI yazısını
+  görürseniz onarımı kapatıp v2.2 Bootstrap dosyasını tekrar açın.
+  Bu araç aynı v2.1/v2.2 uygulama paketini hedefler; farklı bir mevcut PHP
+  veya Composer konumu seçilmişse onarımın dosyaları bulamaması mümkündür.
+  Başka bir hata kodunda rastgele onarım çalıştırmayın.
+• Tarayıcı bulunamadı: Desteklenen tarayıcılardan birinin kurulu olduğunu
+  kontrol edin. Standart dışı kurulumlar için ASC_BROWSER_PATH ortam
+  değişkenine tarayıcının tam EXE yolu verilebilir.
+• Yerel bağlantı hatası: 8000 portunu kullanan eski SocialHub veya başka
+  bir yerel uygulama açıksa kapatın; ardından Bootstrap'ı tekrar açın.
+• Hata kayıtları (Win+R ile %LOCALAPPDATA%\AllSocialControl klasörünü açın):
+    launcher.log
+    versions\be79beadaabc19be\setup.log
+    versions\be79beadaabc19be\composer-repair.log (onarım kullanıldıysa)
+  Logları paylaşmadan önce kişisel bilgileri ve gizli anahtarları temizleyin.
+
+4. ÖNEMLİ SINIRLAMALAR
+----------------------
+• Bu paket ücretsiz, yerel kullanım hedefli bir test sürümüdür. Bazı sosyal
+  platformlar API erişimi için onay, hesap türü veya ücretli kullanım isteyebilir.
+  Tüm hesaplarda otomatik paylaşım veya analiz erişimi garanti edilmez.
+• EXE'ler dijital kod imzalı değildir; Windows güvenlik uyarısı verebilir.
+  Kaynağı doğrulamadan çalıştırmayın ve güvenlik yazılımınızı kapatmayın.
+  SHA256.txt dosyasında iki EXE'nin kontrol değerleri bulunur.
+• Tam çevrimdışı kurulum paketi değildir. Windows üzerinde kapsamlı uçtan
+  uca kurulum, yayınlama ve canlı OAuth/API testleri henüz tamamlanmamıştır.
+  Gerçek hesapları bağlamadan önce deneme ortamında test edin.
+• Otomatik güncelleme ve taşınabilir yedek/geri yükleme henüz yoktur.
+
+Sürüm: Bootstrap v2.2 (Brave / Edge / Chrome / Chromium destekli)
+Proje: https://github.com/mahmuthancandev/all-social-control
+Not: Bu paylaşım ZIP'i GitHub'daki bir yayın değildir; mevcut v2.2 derlemesidir.
